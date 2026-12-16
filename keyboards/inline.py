@@ -3,15 +3,16 @@ from aiogram.utils.keyboard import InlineKeyboardBuilder
 
 
 def get_main_menu_keyboard() -> InlineKeyboardMarkup:
-    """Главное меню с 5 inline-кнопками (2-2-1)"""
+    """Главное меню с 7 inline-кнопками (2-2-2-1)"""
     builder = InlineKeyboardBuilder()
     builder.button(text="👷 Социализация", callback_data="social")
     builder.button(text="️📚 Обучение", callback_data="study")
     builder.button(text="🚎 Транспорт", callback_data="transport")
     builder.button(text="❓ Частые вопросы", callback_data="usual_q")
-    builder.button(text="⁉️ Особые вопросы", callback_data="unusual_q")
+    builder.button(text="👕 Спецодежда", url="https://uniform.vds.group/login")
+    builder.button(text="❗ Особый вопрос", callback_data="unusual_q")
     builder.button(text="📄 Запрос на документы", callback_data="doc_menu")
-    builder.adjust(2, 2, 1)
+    builder.adjust(2, 2, 2, 1)
     return builder.as_markup()
 
 
