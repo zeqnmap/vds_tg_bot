@@ -10,7 +10,7 @@ def get_main_menu_keyboard() -> InlineKeyboardMarkup:
     builder.button(text="🚎 Транспорт", callback_data="transport")
     builder.button(text="❓ Частые вопросы", callback_data="usual_q")
     builder.button(text="👕 Спецодежда", url="https://uniform.vds.group/login")
-    builder.button(text="❗ Особый вопрос", callback_data="unusual_q")
+    builder.button(text="⁉️ Особый вопрос", callback_data="unusual_q")
     builder.button(text="📄 Запрос на документы", callback_data="doc_menu")
     builder.adjust(2, 2, 2, 1)
     return builder.as_markup()
